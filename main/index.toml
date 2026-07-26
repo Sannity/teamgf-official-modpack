@@ -3836,6 +3836,11 @@ hash = "af4dc4828902eae1784568632a749fe9a442943f1570ac0ba3ea75e79934be41"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "42ffb6f5835250003da6ca3667ff751709ea295faee43b49c365b0f6c1e8f4d8"
+metafile = true
+
+[[files]]
 file = "mods/create-powered-jukebox.pw.toml"
 hash = "268a951a586e7217c8018d6f4ccbfc991f0954031eb8dd56ab0372fa287d1919"
 metafile = true
@@ -4483,6 +4488,11 @@ metafile = true
 [[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "05149c12740ae3bd4a504c3a73994630f33565a580aec335595d5b362c4b4e3f"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "6c0fac550bb053ee2728144a28819835823dcc6d04ad7897750431fe55100e53"
 metafile = true
 
 [[files]]
