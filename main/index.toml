@@ -3906,6 +3906,11 @@ hash = "9f6b261565c185ab137b1f4ceceec488e4d6d262b14ef3349c4a88afdac958ae"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-asset-generator.pw.toml"
+hash = "7a4a3b1406c8c3a999958c6a42e95deacbc7bfdeabb51d1fdfafeef36879b54c"
+metafile = true
+
+[[files]]
 file = "mods/easy-homes.pw.toml"
 hash = "778c13bdce089b95196920e4de9410327996ab32fda624dd49b6a50ffbb508ac"
 metafile = true
@@ -3938,6 +3943,11 @@ metafile = true
 [[files]]
 file = "mods/every-compat.pw.toml"
 hash = "27b6bcad452ce222dba747d277f2c81a0338cd2224ce6420e08310c2c74f9e90"
+metafile = true
+
+[[files]]
+file = "mods/excavated-variants.pw.toml"
+hash = "def96d018dbaba2c4751689f6514f1893fd00af688ff89c1884e3242130ad29c"
 metafile = true
 
 [[files]]
