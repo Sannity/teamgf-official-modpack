@@ -1,0 +1,13 @@
+name = "Greeneries"
+filename = "greeneries-neoforge-1.21.1-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3fcb1818153aa4fe50e989daf82d97f2cd122208"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8206332
+project-id = 1352534

@@ -4046,6 +4046,11 @@ hash = "f6bcf591a91c87fe02187642c7311ce08ed9d0d997be0fb5befc41b7fb61b868"
 metafile = true
 
 [[files]]
+file = "mods/greeneries.pw.toml"
+hash = "0c88a4e77a0808181c4d0262b7ca6b7b8fe958e9b1958f708d997f639d7cc82b"
+metafile = true
+
+[[files]]
 file = "mods/grieflogger.pw.toml"
 hash = "964c0651a14e5aec6da78a6668c8cabc4dc1320910fc2852a998152a2ddad611"
 metafile = true
