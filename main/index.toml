@@ -9,6 +9,10 @@ file = "configureddefaults/README.md"
 hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 
 [[files]]
+file = "configureddefaults/config/betterfoliage-client.toml"
+hash = "bc61cd114bbc9a857c2e0e732a3b23b9238b57af13134352d38cd8f5697ada03"
+
+[[files]]
 file = "configureddefaults/config/collapsiblegroups/collapsiblegroups-1.toml.bak"
 hash = "f25cd313918fc2bc21917f5794d7a8775c8faca90e55b261acc3e7365b56b3cd"
 
@@ -3229,28 +3233,12 @@ file = "configureddefaults/config/fancymenu/assets/teamgf/images/Minecraft.png"
 hash = "3a4d498508f48eed7f594a9d4ae80cc43473b7c9831178aaeab9b575b32915f0"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/assets/teamgf/images/Minecraft.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/assets/teamgf/images/button.png"
 hash = "0a2e159360200a39e0c7e9c0db0e6aa034ba4e1f8d99698c004084b5ba6e94cb"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/assets/teamgf/images/button.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/assets/teamgf/images/teamgf_logo_white_shadow.png"
 hash = "c60c1aa65f0b01a30f6c5b383a42e277aa2ec1a966da995a548bf85110563c98"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/assets/teamgf/images/teamgf_logo_white_shadow.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/assets/teamgf/images/teamgf_logo_white_shadow.png:Zone.Identifier:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/assets/teamgf/images/tgf_button.png"
@@ -3267,10 +3255,6 @@ hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 [[files]]
 file = "configureddefaults/config/fancymenu/customizablemenus.txt"
 hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/customizablemenus.txt:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/customization/teamgf.txt"
@@ -3321,136 +3305,68 @@ file = "configureddefaults/config/fancymenu/slideshows/teamgf/1.png"
 hash = "6e68eed830de8e838e1f7d50cdfb1cb641b95633a2e4b46671051c72b83a87e3"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/1.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/2.png"
 hash = "c184733b7e69dd14ed12401119ee0efcb8bce211cea1bdabd75aff9a20e7c4ca"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/2.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/3.png"
 hash = "933b5ce2419e72e734ac631475a377575c7571776c7825708fb592661eb52879"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/3.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/4.png"
 hash = "9ae60b37105baef68a0952a3fccf2c18951692786a6eced9f2ae8dee6f06dc6f"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/4.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/5.png"
 hash = "9acc6d124a9b4605e50d89cf1151338fd0e2a14733b4102332624a83ed901f2b"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/5.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/6.png"
 hash = "b30183084b16e063ad5f91b06ba2853aaff99a7168cfe76c0284e6b42175a82c"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/6.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/7.png"
 hash = "04550ff1a78577336025e700e868594b0300a7a6bd8b0a0c59b7c00ceb5f9782"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/7.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/8.png"
 hash = "7d43bc0702ee85ff7b8747728fde8b8545c8dc253c27b1c805a3aff317150d92"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/8.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/1.png"
 hash = "6e68eed830de8e838e1f7d50cdfb1cb641b95633a2e4b46671051c72b83a87e3"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/1.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/2.png"
 hash = "c184733b7e69dd14ed12401119ee0efcb8bce211cea1bdabd75aff9a20e7c4ca"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/2.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/3.png"
 hash = "933b5ce2419e72e734ac631475a377575c7571776c7825708fb592661eb52879"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/3.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/4.png"
 hash = "9ae60b37105baef68a0952a3fccf2c18951692786a6eced9f2ae8dee6f06dc6f"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/4.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/5.png"
 hash = "9acc6d124a9b4605e50d89cf1151338fd0e2a14733b4102332624a83ed901f2b"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/5.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/6.png"
 hash = "b30183084b16e063ad5f91b06ba2853aaff99a7168cfe76c0284e6b42175a82c"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/6.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/7.png"
 hash = "04550ff1a78577336025e700e868594b0300a7a6bd8b0a0c59b7c00ceb5f9782"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/7.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/8.png"
 hash = "7d43bc0702ee85ff7b8747728fde8b8545c8dc253c27b1c805a3aff317150d92"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/images/8.png:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/slideshows/teamgf/properties.txt"
 hash = "2a8ff528de63feb51adcf35d4c447d4c3ca9de4eb9a75843e68a09ff2a23e336"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/slideshows/teamgf/properties.txt:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/ui_themes/cherry_blossom.json"
@@ -3519,6 +3435,10 @@ hash = "75f2e1ab6bdefe0b61c0d7105f3890642815edda3c9da561035f83339ab23973"
 [[files]]
 file = "configureddefaults/config/modern_industrialization-startup.toml"
 hash = "6289f335872a99e332f06edcc18d3797e3bdcf18c10e3d9c71bb5b0d5b6ea61c"
+
+[[files]]
+file = "configureddefaults/config/sophisticatedbackpacks-server.toml"
+hash = "89c91356bb40efa13f3efbccb6fba41d43a49999f99034043fe95bac9ac5ae0d"
 
 [[files]]
 file = "configureddefaults/global_packs/required_data/Modpack Resources/data/oeb/replacements/coke_blocks.json"
@@ -3591,10 +3511,6 @@ hash = "1adc3bf0824abdbab08974345453d59905a74225ec36933ae50aa71d7324a46d"
 [[files]]
 file = "configureddefaults/global_packs/required_resources/Modpack Resources/pack.mcmeta"
 hash = "747a50b5ff87bdc5eb6a1258f38e6633866764cf35595d56f33897ff642bcd4d"
-
-[[files]]
-file = "configureddefaults/global_packs/required_resources/Modpack Resources/pack.mcmeta:Zone.Identifier"
-hash = "b952d24cf701bc4e7a7d21e1ae85c611824e80579a89836c0cb49b193446ccfe"
 
 [[files]]
 file = "mods/aaron.pw.toml"

@@ -2,7 +2,7 @@
 	#Inverse of the rarity of the extra grass. Increase the value to make it less common.
 	# Default: 2
 	# Range: > 1
-	extraGrassRarity = 15
+	extraGrassRarity = 60
 	#Attempts per tick to spawn a particle
 	# Default: 2
 	# Range: > 0
