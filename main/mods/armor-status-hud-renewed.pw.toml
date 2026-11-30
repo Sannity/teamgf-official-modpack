@@ -1,0 +1,13 @@
+name = "Armor Status HUD Renewed"
+filename = "[1.21.1] Armor Status HUD-1.5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1ea1622c77cba113258036b456215f1f53e14f12"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6131208
+project-id = 388293

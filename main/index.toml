@@ -3603,6 +3603,11 @@ hash = "657a01a86bbf8617e4726c77df08f708e43a3db12db74b837eebd8eb1d93faae"
 metafile = true
 
 [[files]]
+file = "mods/armor-status-hud-renewed.pw.toml"
+hash = "46ae9cacb002c30c569968341328d4cf5124dd2c655e4a7fd1a933d62eda406d"
+metafile = true
+
+[[files]]
 file = "mods/athena.pw.toml"
 hash = "38bddea8d550568799dd7f208c0bbe10280de3e456016a0d59aa20de112a2345"
 metafile = true
@@ -3699,6 +3704,11 @@ hash = "81a903710d109d129c249c105695a96f4bad5e0acf7068920fb191ba791c14ce"
 [[files]]
 file = "mods/chicken-chunks-1-8.pw.toml"
 hash = "0c5947bf5c0c9d589e3b341285840a2233d2dc32cb050d994ddb65fae68c65c7"
+metafile = true
+
+[[files]]
+file = "mods/chickensshed.pw.toml"
+hash = "4177901434c1e7bcd0edcc3485d00113fe78da5489dfe76daf82db9ce7f00df7"
 metafile = true
 
 [[files]]
@@ -3819,6 +3829,16 @@ metafile = true
 [[files]]
 file = "mods/draconic-evolution.pw.toml"
 hash = "bc1d52bd43eace5fe032e8815df90323adcc82ab765d382d5d4a536eee3a0f06"
+metafile = true
+
+[[files]]
+file = "mods/drippy-early-loading-module.pw.toml"
+hash = "66b6bf2d893aa38e6489027fc97de644283349b13b1263fecc7c8af5e0b5236f"
+metafile = true
+
+[[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "9d0682ec9191f72e81a4b84ffdc75a4d219e17a8a3d0151e0cf6633e34c786fd"
 metafile = true
 
 [[files]]
@@ -4447,6 +4467,11 @@ hash = "c69dcffbc7e5fd5a78a8292d696d589be53e9a6c3edbb8317d9fc441b54589f9"
 metafile = true
 
 [[files]]
+file = "mods/simplehats.pw.toml"
+hash = "fd1b9f881bee267f3aacb4af63080f19f5272503deae35a7d3d9c57ad2e896a4"
+metafile = true
+
+[[files]]
 file = "mods/skniros-nether-end-ores.pw.toml"
 hash = "192cbdfa7da7a80e6a74e441d75dec5bca5349acbf423942ba1849e99365f812"
 metafile = true
@@ -4499,6 +4524,11 @@ metafile = true
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "cf4e5f63253b423171e41bbe4a55891a48cbabd9cb029952f7c8df70d74553b7"
+metafile = true
+
+[[files]]
+file = "mods/spice-of-life-carrot-edition.pw.toml"
+hash = "e520ad446364dff7dd50896108a96140f3f5598b72003dade5b17308fa9ef2a9"
 metafile = true
 
 [[files]]
