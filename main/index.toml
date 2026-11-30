@@ -3937,6 +3937,11 @@ hash = "076fa5496f2a724cfec0edaaabe02f7f2564be24a0368522846dfa130c442ff5"
 metafile = true
 
 [[files]]
+file = "mods/forgematica.pw.toml"
+hash = "a3c75bc0e7d01eb2c5903c3706a2316f60fb39ac8d5cc2ae73dde292f8ca9466"
+metafile = true
+
+[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "cf830d58f960a29252c03ad6d90c3a3f97be26b0cd113f89210b7f70a41e4c06"
 metafile = true
@@ -4137,6 +4142,11 @@ hash = "37e96fec653b3a8463d08eec8264fb8f97a9497b8a50723dd659c193a70f021f"
 metafile = true
 
 [[files]]
+file = "mods/mafglib.pw.toml"
+hash = "60192f7045f05139c5c237f9329130086d36f38f4763bebb116ac916ad829129"
+metafile = true
+
+[[files]]
 file = "mods/mcjtylib.pw.toml"
 hash = "b72d3f3171eb5b38308c3960dfca5716c708f29b0ea8055a589f32528bed6db4"
 metafile = true
@@ -4319,6 +4329,16 @@ metafile = true
 [[files]]
 file = "mods/productive-metalworks.pw.toml"
 hash = "694d12649998576224bbaa1b13939e1fd6e099320d73a0c5304e442f3c037652"
+metafile = true
+
+[[files]]
+file = "mods/productivebees.pw.toml"
+hash = "668fee9b5c83dcc80ed92ebb4d7b35cc7462b1f12682ddb9ef3511f71c25dd5c"
+metafile = true
+
+[[files]]
+file = "mods/productivetrees.pw.toml"
+hash = "715c7de99440fc5c5b4df757b4b23d1186888d3d63d4214764197a3fb0027d90"
 metafile = true
 
 [[files]]
