@@ -1,13 +1,13 @@
 name = "BetterBlockZ"
-filename = "betterblockz-0.2.9-1.21.1-neoforge.jar"
+filename = "betterblockz-0.2.10-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "859aede566bf73e0bd65e3a498aeca32f9a24525"
+hash = "c8a69cfd467c212b27a701a4169f9e358d4ce728"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8077446
+file-id = 8545060
 project-id = 1361873

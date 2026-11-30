@@ -3639,7 +3639,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterblockz.pw.toml"
-hash = "771899387b456984d3930eb7ebbd4d31109371ca6155e32550e06090eb361cee"
+hash = "34359409b575554cbbe1ec92238d72271204d27a9828e5c62a11bc3e21da1a51"
 metafile = true
 
 [[files]]
@@ -4423,7 +4423,7 @@ metafile = true
 
 [[files]]
 file = "mods/rechiseled.pw.toml"
-hash = "a5baf69c2cb3f12339e20cd52b30a5d1eb46c620f65662f8452ac0e8d0bc113a"
+hash = "ae8e448fe3c56667203cd20d9e96058594a8e263d96bc64fbcaebd07b89d23c9"
 metafile = true
 
 [[files]]
