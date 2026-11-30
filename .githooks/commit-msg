@@ -1,0 +1,94 @@
+#!/usr/bin/env sh
+# Enforce Conventional Commits matching release-please-config.json
+# and require `mod(<slug>): ...` when adding or removing mods in main/mods/.
+
+set -eu
+
+MSG_FILE="${1:-}"
+if [ -z "$MSG_FILE" ] || [ ! -f "$MSG_FILE" ]; then
+    exit 0
+fi
+
+# Extract first non-empty, non-comment line (strip CR for Windows editors)
+SUBJECT=$(awk '
+    { sub(/\r$/, "") }
+    /^[[:space:]]*#/ { next }
+    /^[[:space:]]*$/ { next }
+    { print; exit }
+' "$MSG_FILE")
+
+if [ -z "$SUBJECT" ]; then
+    echo "commit-msg: empty commit message." >&2
+    exit 1
+fi
+
+# Allow standard Git-generated messages
+case "$SUBJECT" in
+    "Merge "*|"Revert "*|"fixup! "*|"squash! "*|"amend! "*)
+        exit 0
+        ;;
+esac
+
+# Validate type(optional-scope)!: description
+if ! printf '%s\n' "$SUBJECT" | grep -Eq '^(feat|fix|mod|update|chore)(\([a-z0-9._/-]+\))?(!)?: [^[:space:]].*$'; then
+    cat >&2 <<EOF
+commit-msg: invalid commit message header:
+  $SUBJECT
+
+Expected Conventional Commit format (matching release-please-config.json):
+  <type>(<optional-scope>): <description>
+
+Allowed types:
+  mod     - Adding, removing, or changing mods (e.g. "mod(entangled): Add Entangled")
+  update  - Updating mod versions (e.g. "update: update all mods")
+  feat    - New pack feature (bumps minor version)
+  fix     - Bug/config fix (bumps patch version)
+  chore   - Repo/tooling/maintenance (hidden from changelog)
+
+(Use --no-verify to bypass for temporary WIP commits.)
+EOF
+    exit 1
+fi
+
+TYPE=$(printf '%s\n' "$SUBJECT" | sed -E 's/^([a-z]+).*$/\1/')
+HAS_SCOPE=0
+if printf '%s\n' "$SUBJECT" | grep -Eq '^[a-z]+\([a-z0-9._/-]+\)'; then
+    HAS_SCOPE=1
+fi
+
+# Check if staged changes add or delete files in main/mods/
+MOD_ADDS_DELS=$(git diff --cached --name-status --diff-filter=AD -- main/mods/ 2>/dev/null || true)
+
+if [ -n "$MOD_ADDS_DELS" ]; then
+    MOD_COUNT=$(printf '%s\n' "$MOD_ADDS_DELS" | wc -l | tr -d ' ')
+    FIRST_FILE=$(printf '%s\n' "$MOD_ADDS_DELS" | head -n 1 | awk '{print $2}')
+    FIRST_SLUG=$(basename "$FIRST_FILE" | sed -E 's/\.pw\.toml$//; s/\.jar$//')
+
+    if [ "$TYPE" != "mod" ]; then
+        cat >&2 <<EOF
+commit-msg: staged changes add or remove mod(s) in main/mods/, so commit type must be "mod" (got "$TYPE"):
+  $SUBJECT
+
+Staged mod additions/removals:
+$MOD_ADDS_DELS
+
+Use:
+  mod($FIRST_SLUG): Add/Remove ...   (for a single mod)
+  mod: Add/Remove ...                (for multiple mods)
+EOF
+        exit 1
+    fi
+
+    if [ "$MOD_COUNT" -eq 1 ] && [ "$HAS_SCOPE" -eq 0 ]; then
+        cat >&2 <<EOF
+commit-msg: single mod addition/removal should include a scope:
+  $SUBJECT
+
+Expected:
+  mod($FIRST_SLUG): <description>
+EOF
+        exit 1
+    fi
+fi
+
+exit 0
