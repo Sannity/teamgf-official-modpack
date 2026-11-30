@@ -3668,8 +3668,23 @@ hash = "494085aa69b507bfc95cdad935a5eb005740de59c0052d0ac0bed1405fbab7b8"
 metafile = true
 
 [[files]]
+file = "mods/bookshelf.pw.toml"
+hash = "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308"
+metafile = true
+
+[[files]]
 file = "mods/borderless.pw.toml"
 hash = "e30d4fa1f4f60479ee63f2d85947bb12b6bfe888124d79ee0f16390ec1710ab8"
+metafile = true
+
+[[files]]
+file = "mods/botany-pots.pw.toml"
+hash = "f200a085681a40047222b701f6a52fc098b51702a2debd909d1789fac78a9c38"
+metafile = true
+
+[[files]]
+file = "mods/botany-trees.pw.toml"
+hash = "66f64dd86c6a39c69d0feca05c79f58f30ebffcd6d4851628b671acb6eb8be18"
 metafile = true
 
 [[files]]
@@ -4324,6 +4339,11 @@ metafile = true
 [[files]]
 file = "mods/porting-dead-libs.pw.toml"
 hash = "c35a4434ec4d199d85e4527edcc3d35e04fd6a3e47b0fbfaca2c4064e8f99e20"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "eab2f56ff9135b3b7253ea5a73deae2f887e2876f5f0432936044a6e926937b4"
 metafile = true
 
 [[files]]
