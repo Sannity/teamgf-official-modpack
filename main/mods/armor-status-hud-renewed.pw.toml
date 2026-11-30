@@ -1,6 +1,6 @@
 name = "Armor Status HUD Renewed"
 filename = "[1.21.1] Armor Status HUD-1.5.2.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

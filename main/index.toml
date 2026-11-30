@@ -3604,7 +3604,7 @@ metafile = true
 
 [[files]]
 file = "mods/armor-status-hud-renewed.pw.toml"
-hash = "46ae9cacb002c30c569968341328d4cf5124dd2c655e4a7fd1a933d62eda406d"
+hash = "b57fd98e41b371095f2d9fad7b1d27b37244422f585d14ea08b3d637dc27c204"
 metafile = true
 
 [[files]]
@@ -3833,12 +3833,12 @@ metafile = true
 
 [[files]]
 file = "mods/drippy-early-loading-module.pw.toml"
-hash = "66b6bf2d893aa38e6489027fc97de644283349b13b1263fecc7c8af5e0b5236f"
+hash = "19776c75ad7111c0f687a1a1fd87e73ee9327c94ce9caf8fc58188969dce487e"
 metafile = true
 
 [[files]]
 file = "mods/drippy-loading-screen.pw.toml"
-hash = "9d0682ec9191f72e81a4b84ffdc75a4d219e17a8a3d0151e0cf6633e34c786fd"
+hash = "a0a08557c2985af8f6c92adef8b654c8f8b239277c4bb8eb94810b22109cc351"
 metafile = true
 
 [[files]]
