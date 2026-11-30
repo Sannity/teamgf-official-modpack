@@ -3953,7 +3953,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgematica.pw.toml"
-hash = "a3c75bc0e7d01eb2c5903c3706a2316f60fb39ac8d5cc2ae73dde292f8ca9466"
+hash = "6867fc4a8a1d992ee908e06d9275b103430822f04e77e3fcd9b168571382cc48"
 metafile = true
 
 [[files]]
@@ -4158,7 +4158,7 @@ metafile = true
 
 [[files]]
 file = "mods/mafglib.pw.toml"
-hash = "60192f7045f05139c5c237f9329130086d36f38f4763bebb116ac916ad829129"
+hash = "ae65ab4e0f5cf77997638e01a83ebdf960cfd4e7362cf8a8c1582c007205779d"
 metafile = true
 
 [[files]]
