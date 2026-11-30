@@ -3877,6 +3877,11 @@ hash = "a74041756bbe32a564ada2592a099bd0e868e2540277133ce9ce38f006723ab0"
 metafile = true
 
 [[files]]
+file = "mods/entangled.pw.toml"
+hash = "019d7c110e2fcf7c908d4f58c7abd29ac2adbd20631fa63d77cb35d8dd6c2a45"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "346f28e2ec19543a6b410bf2cf5389401bc6d1aa0189e39d07bf11d64d8bd321"
 metafile = true
