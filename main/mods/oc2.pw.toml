@@ -1,0 +1,13 @@
+name = "OpenComputers II"
+filename = "oc2-MC1.21.1-neoforge-0.12.1-d672c55.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f1b5e0a9e5ce7c4f612e96b02784ab5c89e64ab6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9562040
+project-id = 437654

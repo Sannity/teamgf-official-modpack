@@ -4162,6 +4162,11 @@ hash = "60192f7045f05139c5c237f9329130086d36f38f4763bebb116ac916ad829129"
 metafile = true
 
 [[files]]
+file = "mods/markdownmanual.pw.toml"
+hash = "ba0dde9e4b56e6e3f79360e7ec80e08f0f38cfe584de373abfba6091c86ef7fb"
+metafile = true
+
+[[files]]
 file = "mods/mcjtylib.pw.toml"
 hash = "b72d3f3171eb5b38308c3960dfca5716c708f29b0ea8055a589f32528bed6db4"
 metafile = true
@@ -4254,6 +4259,11 @@ metafile = true
 [[files]]
 file = "mods/notenoughrecipebook.pw.toml"
 hash = "02c4f941c76c49cbaeb17e549dc0e37562ff5cbd6ca51fec9d8da3bb73538507"
+metafile = true
+
+[[files]]
+file = "mods/oc2.pw.toml"
+hash = "1816047ed124c9820c2168a514edf08930ef9b1c209c9d74b10105dc75ca8366"
 metafile = true
 
 [[files]]
