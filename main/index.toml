@@ -3533,6 +3533,11 @@ hash = "81a0b529e89d4b9a370b931ed93f2c643b8a6187cefbe548d02ce6dbf6ce05d6"
 metafile = true
 
 [[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "b8e2705fef6e92a224508cd09a5e77f5600937e8f519d229bc7437156128faf3"
+metafile = true
+
+[[files]]
 file = "mods/adapted-mobs.pw.toml"
 hash = "65aef9d6589962e432f04933d521addcda1358a51cba3deda3a431f9c6c2d050"
 metafile = true
@@ -3764,6 +3769,11 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "e95dae6d96a6fd51e34a470f3950e543434007afb9d07c3adc07507bbea33219"
+metafile = true
+
+[[files]]
+file = "mods/common-storage-lib.pw.toml"
+hash = "9f7ce01579bfa07cd81b9caf3222bcead5e1dd44f7f22e1b016ac91b4095144d"
 metafile = true
 
 [[files]]
@@ -4459,6 +4469,11 @@ metafile = true
 [[files]]
 file = "mods/resourceful-config.pw.toml"
 hash = "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "aa83553db30adc47f86010f6443340251323a62ee3f9415a0c4332cb6d502419"
 metafile = true
 
 [[files]]
