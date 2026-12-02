@@ -1,5 +1,45 @@
 # Changelog
 
+## [3.4.0](https://github.com/Sannity/teamgf-official-modpack/compare/v3.3.1...v3.4.0) (2026-12-02)
+
+
+### Bug Fixes
+
+* **config:** tune foliage, add sophisticated backpack config, clean pack index ([dae470a](https://github.com/Sannity/teamgf-official-modpack/commit/dae470a7a21e6dd3dc5b44d9d99df07cdac870a3))
+* make client only mods client only ([728e94b](https://github.com/Sannity/teamgf-official-modpack/commit/728e94bcdf75692e9d0b8a01d70941d53aef1e2c))
+* **mods:** mark Forgematica and MaFgLib as client-only ([a64eca0](https://github.com/Sannity/teamgf-official-modpack/commit/a64eca08713b904311a8a2113635c28fae4c0710))
+* **mods:** mark Waystones2Waypoints2 as both-sided ([251defc](https://github.com/Sannity/teamgf-official-modpack/commit/251defc2c3e640ea1fd724b7564b2d80c93c14cb))
+
+
+### Modpack Changes
+
+* Add Ad Astra, Resourceful Lib, and Common Storage Lib ([cde89bd](https://github.com/Sannity/teamgf-official-modpack/commit/cde89bd09f161efc2ec1743512407b34e158d842))
+* Add Armor Status HUD Renewed, ChickensShed, Drippy Loading Screen, Simple Hats, and Spice of Life: Carrot Edition ([50a9fc1](https://github.com/Sannity/teamgf-official-modpack/commit/50a9fc115857e9b2657cd7b6402719e115c41ee7))
+* add botany pots partial replacement for Garden stuff ([5d11191](https://github.com/Sannity/teamgf-official-modpack/commit/5d1119155773d130faef6ab03295d20baf6f8c09))
+* add Forgematica , mafglib, productive bees, and productive trees mods ([92c532d](https://github.com/Sannity/teamgf-official-modpack/commit/92c532debebe043913b2accc75107323ce2c9c93))
+* Add OpenComputers II and Markdown Manual ([722248f](https://github.com/Sannity/teamgf-official-modpack/commit/722248f4b954bbe871bfd6342424b3daa353147a))
+* Add spark and Observable ([2a24d43](https://github.com/Sannity/teamgf-official-modpack/commit/2a24d43e7e527540d6a3e754c2d92994ca75a5cd))
+* **controlling:** Add Controlling ([2501ce1](https://github.com/Sannity/teamgf-official-modpack/commit/2501ce1691dc2fed6729de69befb0b1fcd22996e))
+* **entangled:** Add Entangled ([3fe8fc5](https://github.com/Sannity/teamgf-official-modpack/commit/3fe8fc5f6f0c13e5f7e7b53aafae343a185ec7cb))
+* **excavated-variants:** Added Excavated variants ([8c04797](https://github.com/Sannity/teamgf-official-modpack/commit/8c047975f70c3528046df08c71ab3d58dbecb548))
+* **get-it-together-drops:** add Get it Together, Drops! mod partial replacement for Stackie ([2e2fdd5](https://github.com/Sannity/teamgf-official-modpack/commit/2e2fdd53137826562674dfff8bf37c53324abf7c))
+* **greeneries:** Add Greeneries ([870cb46](https://github.com/Sannity/teamgf-official-modpack/commit/870cb46e2ccb6ebcb2caab3b8902e09955c01c55))
+* **productive-metalworks:** add Productive Metalworks mod partial replacement for Tinkers Construct ([cdf9898](https://github.com/Sannity/teamgf-official-modpack/commit/cdf9898860f021ace74a8e066f62c427c43abb06))
+* **railcraft-reborn:** add railcraft-reborn mod ([0aee8b0](https://github.com/Sannity/teamgf-official-modpack/commit/0aee8b017937ba2ccbe636d660a2662a401e3253))
+* **super-factory-manager:** Add Super Factory Manager ([8b2e53c](https://github.com/Sannity/teamgf-official-modpack/commit/8b2e53cddaf8464b986510c57771bc4fa150e11b))
+* update versions ([ac565de](https://github.com/Sannity/teamgf-official-modpack/commit/ac565de7383daf61f28cb876aaa385545db328cd))
+
+
+### Modpack Updates
+
+* update BetterBlockZ (0.2.10) and Rechiseled (1.2.6) ([f162aba](https://github.com/Sannity/teamgf-official-modpack/commit/f162aba64aaba55b3fa39de37fc37f10758547a3))
+
+
+### Miscellaneous
+
+* **main:** release 3.4.0 ([7bee7a6](https://github.com/Sannity/teamgf-official-modpack/commit/7bee7a656bfa9e27537ed29eee2d9c5f3bd9708b))
+* **main:** release 3.4.0 ([6ff4337](https://github.com/Sannity/teamgf-official-modpack/commit/6ff43379158241854c5c979ec6d57e35421ae1b1))
+
 ## [3.3.1](https://github.com/Sannity/teamgf-official-modpack/compare/v3.3.0...v3.3.1) (2026-07-25)
 
 
