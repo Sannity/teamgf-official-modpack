@@ -1,13 +1,13 @@
 name = "Improved Sign Editing"
-filename = "improvedsignediting-1.21.1-1.5.jar"
+filename = "improvedsignediting-1.21.1-1.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a4c9c00e4abd9333f4370ab12dc51fbde3ff7abd"
+hash = "d3555da626bcd48532d4c9c9d6fb23b7b7e0e22f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6185676
+file-id = 9033862
 project-id = 952629

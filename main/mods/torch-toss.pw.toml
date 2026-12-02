@@ -1,13 +1,13 @@
 name = "Torch Toss"
-filename = "torchtoss-neoforge-1.21.1-1.2.0+1.21.1.jar"
+filename = "torchtoss-neoforge-5.4.1-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "01bd8a74bf30fa4c3931a7a4fa04c6ac1485d135"
+hash = "cf3414acf92abc2d4a50aa77aa2af07a0964a12f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6196946
+file-id = 9839236
 project-id = 1191803

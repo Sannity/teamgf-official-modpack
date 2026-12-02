@@ -1,13 +1,13 @@
 name = "GriefLogger"
-filename = "grieflogger-1.2.9-1.21.1-neoforge.jar"
+filename = "grieflogger-1.2.10-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ba6ec8e601aeb92aeadf1c364192f7bad2e2b349"
+hash = "57b15265ae4aec0c2c5182f4f26b0ea1b3ff63f4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7106607
+file-id = 8546906
 project-id = 435029

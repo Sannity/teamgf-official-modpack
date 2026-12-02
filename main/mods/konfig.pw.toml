@@ -1,0 +1,13 @@
+name = "Konfig"
+filename = "konfig-neoforge-0.10.3-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a4ec41e9fd8017eda3782b25eaaa7fc9dac30555"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9515412
+project-id = 1479633

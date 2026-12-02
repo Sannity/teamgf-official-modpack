@@ -1,0 +1,13 @@
+name = "Wisp & Willow"
+filename = "wispwillow-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "26b419f77443ee0073a717132f4331bd009ac3bc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9092797
+project-id = 1674900

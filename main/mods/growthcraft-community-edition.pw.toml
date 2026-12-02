@@ -1,13 +1,13 @@
 name = "Growthcraft Community Edition"
-filename = "growthcraft-1.21.1.6.jar"
+filename = "growthcraft-1.21.1.10.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1e388ab4a25c98fb60fffd722cc09ab23e8415e9"
+hash = "b4f38e1a6d5a85da75c05dd13cba601746469818"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8377770
+file-id = 9364395
 project-id = 235092

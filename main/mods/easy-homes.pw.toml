@@ -1,13 +1,13 @@
 name = "Easy Homes"
-filename = "easy_homes-21.1.6-neoforge.jar"
+filename = "easy_homes-neoforge-1.0.1+1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9a20c679c5a93dc447eb6569b4f7e946f809330f"
+hash = "aedc209ca7262203fa1c8dd3a7f2e0ea08abec9f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6109382
+file-id = 9127901
 project-id = 1163866

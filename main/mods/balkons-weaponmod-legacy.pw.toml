@@ -1,13 +1,13 @@
 name = "Balkon's WeaponMod: Legacy"
-filename = "weaponmod-neoforge-1.21-1.24.6.jar"
+filename = "weaponmod-neoforge-1.21.1-1.25.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2d9370659df86ca2b028143c581e5d293653ca51"
+hash = "1c36dc5cc9f01c9ba5f4b46f635b484cc4bb4d3a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8260435
+file-id = 9269284
 project-id = 1033985

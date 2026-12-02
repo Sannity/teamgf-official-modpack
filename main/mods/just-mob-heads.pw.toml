@@ -1,13 +1,13 @@
 name = "Just Mob Heads"
-filename = "justmobheads-1.21.1-9.3.jar"
+filename = "justmobheads-1.21.1-9.7.jar"
 side = "server"
 
 [download]
 hash-format = "sha1"
-hash = "8e1abf228e5a72d6616260d28f00d344d56cddd7"
+hash = "246907635394ab2a008a4e4e2aa849e3a0a4b939"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8260871
+file-id = 9513000
 project-id = 293320

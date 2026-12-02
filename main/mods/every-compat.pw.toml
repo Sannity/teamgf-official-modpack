@@ -1,13 +1,13 @@
 name = "Every Compat (Wood Good)"
-filename = "everycomp-1.21-2.11.47-neoforge.jar"
+filename = "everycomp-1.21-2.11.62-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f7bfb12bed64e21b42440602bc90a12b230a6cc6"
+hash = "628ce9187990f9c51c9239c2816b272807b7ee34"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8497564
+file-id = 9818953
 project-id = 628539

@@ -1,13 +1,13 @@
 name = "Bibliobiomes Legacy"
-filename = "bibliobiomes-1.21.1-1.6.2.jar"
+filename = "bibliobiomes-1.21.1-1.6.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5128b9a9f9f9bb1d8571f87f8529bf62ffcc6920"
+hash = "a742e7bd2d75d5388f77b540de35a06a30753f83"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8049908
+file-id = 9324198
 project-id = 1230590

@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:or",
+    "values": [
+      "#minecraft:is_river",
+      "#wispwillow:has_fen_traces"
+    ]
+  },
+  "features": "wispwillow:whisperreed_patch",
+  "step": "vegetal_decoration"
+}

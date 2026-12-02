@@ -1,13 +1,13 @@
 name = "Silent Gear JEI"
-filename = "silentgearjei-1.2.0.jar"
+filename = "silentgearjei-1.2.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c3505ea50c733d715ae7c60ffb19179be2952c0d"
+hash = "23363d7aa9b6ea53d6874c1f9629f70495ce8486"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8271670
+file-id = 8712154
 project-id = 1463706

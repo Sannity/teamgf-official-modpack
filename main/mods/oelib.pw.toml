@@ -1,13 +1,13 @@
 name = "One Enough Lib"
-filename = "OELib-neoforge-1.21.1-0.2.3.jar"
+filename = "oelib-neoforge-1.21.1-0.3.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8457b2423f62c896ef8c290ab511a0a71b442750"
+hash = "1a7131618d5b3e2030729e149098e2f3114dd43e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7886017
+file-id = 9486535
 project-id = 1319210

@@ -1,13 +1,13 @@
 name = "Every Compat (Gems Realm)"
-filename = "gemsrealm-1.21-2.11.3-neoforge.jar"
+filename = "gemsrealm-1.21-2.11.7-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f5103b91488597ccc856aa85285f9ec6958f34bc"
+hash = "c44cf70a9fb66bc415bf8f7c9ee644e5198df929"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8020040
+file-id = 9583630
 project-id = 1289099

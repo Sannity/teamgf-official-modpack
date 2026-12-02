@@ -1,13 +1,13 @@
 name = "Amber Lib"
-filename = "amber-neoforge-1.21.1-3.0.0+1.21.1.jar"
+filename = "amber-neoforge-11.7.1-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "efe2bcc877543b2d75d0318d93e974dbb1aa8680"
+hash = "ea1ecf5d4396a2191eb671676397b2cfd62d6da9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6243696
+file-id = 9837252
 project-id = 1139910

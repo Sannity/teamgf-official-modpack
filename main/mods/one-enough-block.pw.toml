@@ -1,13 +1,13 @@
 name = "One Enough Block"
-filename = "oneenoughblock-neoforge-1.21.1-1.1.2-hotfix.jar"
+filename = "OneEnoughBlock-neoforge-1.21.1-1.1.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6480166a84d319555b071af2eead3a50f8b6db78"
+hash = "0ee93cf640a4524c090775dec2b4a84a52aea797"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7471732
+file-id = 9405256
 project-id = 1356867
